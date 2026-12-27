@@ -5,7 +5,7 @@
 ## 准备
 
 - [ ] Python 3.10+ 可用
-- [ ] 已克隆上游仓库 `https://github.com/gfydfhcf/wechat-ilink-muse-bridge`
+- [ ] 已克隆上游仓库 `https://github.com/xrkorz/wechat-ilink-muse-bridge`
 - [ ] 已在仓库里执行 `pip install -r requirements.txt`
 - [ ] 已选定数据目录（在仓库之外），并对每条命令都导出 `ILINK_DATA_DIR=<dir>`
 - [ ] `python3 ilink.py preflight` 全部通过

@@ -24,7 +24,7 @@
 
 桥本身的代码不在这个仓库里。它在上游仓库，MIT 开源：
 
-https://github.com/gfydfhcf/wechat-ilink-muse-bridge
+https://github.com/xrkorz/wechat-ilink-muse-bridge
 
 这个 skill 教 Muse 去克隆上游仓库、按上游 `AGENTS.md` 部署，并补上 2026-11-26 至 2026-11-28 一次真实部署里验证过的生产经验。
 
@@ -41,7 +41,7 @@ Muse 会按 `SKILL.md` 自己完成部署，你只需要在扫码那一步拿出
 Muse 原生 skill，放到 custom skills 目录即可：
 
 ```bash
-git clone https://github.com/samirlindskog538-web/muse-wechat-ilink-skill.git
+git clone https://github.com/xrkorz/muse-wechat-ilink-skill.git
 cp -r muse-wechat-ilink-skill ~/workspace/custom-skills/muse-wechat-ilink
 ```
 
@@ -105,6 +105,6 @@ MIT
 
 ## English summary
 
-**Muse WeChat iLink Skill.** Connect Muse itself to WeChat over Tencent's official iLink protocol (`ilinkai.weixin.qq.com`), in Muse hook mode with 5-second long polling, QR-code login, a 10-minute owner-binding window, proactive pushes and a watchdog. This skill teaches your Muse agent to clone the upstream bridge ([wechat-ilink-muse-bridge](https://github.com/gfydfhcf/wechat-ilink-muse-bridge)), deploy it following its `AGENTS.md`, and apply production lessons verified in a real deployment on 2026-11-26 to 2026-11-28, including the cached `context_token` expiring after about 4.5 hours and refreshing when the owner sends any WeChat message.
+**Muse WeChat iLink Skill.** Connect Muse itself to WeChat over Tencent's official iLink protocol (`ilinkai.weixin.qq.com`), in Muse hook mode with 5-second long polling, QR-code login, a 10-minute owner-binding window, proactive pushes and a watchdog. This skill teaches your Muse agent to clone the upstream bridge ([wechat-ilink-muse-bridge](https://github.com/xrkorz/wechat-ilink-muse-bridge)), deploy it following its `AGENTS.md`, and apply production lessons verified in a real deployment on 2026-11-26 to 2026-11-28, including the cached `context_token` expiring after about 4.5 hours and refreshing when the owner sends any WeChat message.
 
 Quick start: tell your Muse "help me connect WeChat to you with the muse-wechat-ilink skill", scan the QR code when asked, then send the bot any WeChat message within 10 minutes to bind yourself as owner. The full deployment guide is `SKILL.md` (English, agent-facing); the Chinese sections above are the user-facing guide.

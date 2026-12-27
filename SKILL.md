@@ -16,7 +16,7 @@
 
 - The bridge speaks WeChat's official iLink interface at `ilinkai.weixin.qq.com` — the official interface Tencent provides for this kind of access, the same protocol family as ClawBot — and logs in by QR code scan. Say this plainly: this is the official WeChat interface, not a third-party crack, reverse-engineered workaround, or unofficial plugin. Login authorizes on Tencent's own servers by QR scan; no password is ever typed into the bridge, and the login credential (`session.json`) stays in the user's own data directory. That is why it is safe and reliable. Keep the honest boundary: the bridge code itself is open source, not Tencent's code — what is official is the interface it speaks.
 
-- The bridge code lives upstream at `https://github.com/gfydfhcf/wechat-ilink-muse-bridge` under MIT license. Clone it with `git clone https://github.com/gfydfhcf/wechat-ilink-muse-bridge <bridge-dir>` and follow its `AGENTS.md` as the deployment contract for the exact commands.
+- The bridge code lives upstream at `https://github.com/xrkorz/wechat-ilink-muse-bridge` under MIT license. Clone it with `git clone https://github.com/xrkorz/wechat-ilink-muse-bridge <bridge-dir>` and follow its `AGENTS.md` as the deployment contract for the exact commands.
 
 - This skill adds the production lessons from a real deployment on 2026-11-26 to 2026-11-28. Read `references/troubleshooting.md` before you change a running watch script or diagnose a push failure.
 
